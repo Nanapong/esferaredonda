@@ -1,0 +1,24 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0a0a0a;
+  }
+  
+  .esfera {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    
+    /* efeito 3D */
+    background: radial-gradient(circle at 30% 30%, #ffffff, #ff0000 40%, #800000 70%);
+    
+    box-shadow:
+      inset -10px -15px 25px rgba(0,0,0,0.6),
+      inset 10px 10px 20px rgba(255,255,255,0.2),
+      0 15px 30px rgba(0,0,0,0.8);
+  
+    transition: 0.4s;
+    cursor: pointer;
+  }
